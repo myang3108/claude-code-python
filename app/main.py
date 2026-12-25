@@ -51,7 +51,7 @@ def main():
     print("Logs from your program will appear here!", file=sys.stderr)
 
     # TODO: Uncomment the following line to pass the first stage
-    if chat.choices[0].message.tool_calls is None or chat.choices[0].nessage.tool_calls == []:
+    if chat.choices[0].message.tool_calls is None or chat.choices[0].message.tool_calls == []:
         print("missing tool calls array")
         
     if chat.choices[0].message.tool_calls is not None:
